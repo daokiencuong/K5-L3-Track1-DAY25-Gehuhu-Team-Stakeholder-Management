@@ -4,4 +4,4 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| Nguyễn Hải Anh | 3 | 3 | 3 | 4 | Tốc độ ra code nhanh nhờ CI, nhưng chưa rõ bao giờ được chạy thử với nhân viên thật nên hơi chùng. |
+| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
