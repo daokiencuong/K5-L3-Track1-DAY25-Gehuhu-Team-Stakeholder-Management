@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Gehuhu |
+| Dự án và việc AI hỗ trợ | P-018 Onboarding Buddy: hỗ trợ HR xây lộ trình học Four C từ tài liệu nội bộ đã duyệt; nhân viên mới học, làm quiz và hỏi đáp có trích dẫn theo phân quyền. |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng trực tiếp: chuyên viên HR vận hành và nhân viên mới. Vai trò cần xác nhận quyền quyết định pilot, dùng chính thức và dữ liệu thật: Giám đốc Nhân sự, chủ dự án và phụ trách an toàn dữ liệu/IT. |
+| Giai đoạn hiện tại | MVP đã được kiểm thử trên dữ liệu giả lập; nhóm đang chuẩn bị điều kiện cho pilot, chưa có bằng chứng pilot với nhân viên thật. |
+| Vấn đề cần xử lý tiếp | Chưa chốt chính sách PR-Q1/AUTH-01 cho email tài khoản thật; cần bộ đánh giá theo vị trí và bằng chứng vận hành trước khi xin pilot hoặc dùng chính thức. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.

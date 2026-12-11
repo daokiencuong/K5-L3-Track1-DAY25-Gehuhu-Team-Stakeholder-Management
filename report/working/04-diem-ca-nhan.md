@@ -4,4 +4,4 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Đào Kiên Cường | 3 | 2 | 1 | 3 | Điểm tự chấm đã được Cường xác nhận. Lo bộ đánh giá và PR-Q1 chậm mốc; nhóm cần thống nhất lúc nào dừng thêm tính năng mới để tập trung hoàn thiện điều kiện pilot. |
