@@ -20,7 +20,8 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| ChatGPT (Codex) | Hỗ trợ đọc yêu cầu, soạn và rà soát README.md, TEAM.md, Bài 1, phiếu cá nhân | Đối chiếu RUBRIC.md, RULES.md, SUBMISSION.md, ảnh stakeholder và tài liệu P-018; nhóm đã tự rà soát lại trước khi nộp |
+| ChatGPT (Codex) | Hỗ trợ đọc yêu cầu, soạn và rà soát README.md, TEAM.md, Bài 1 và phiếu cá nhân của trưởng nhóm | Đối chiếu RUBRIC.md, RULES.md, SUBMISSION.md, ảnh stakeholder và tài liệu P-018; tách rõ giả định cần xác minh khỏi số đo thực tế và tự rà soát lại trước khi nộp |
+| Antigravity (Gemini) | Gợi ý phân chia đầu việc 4 checkpoint; hỗ trợ soạn bản nháp Bài 2, Bài 3, Bài 4 và các phiếu cá nhân; xuất bộ ảnh tóm tắt 1 trang (`01`–`04*.png`); rà soát lỗi cú pháp Mermaid, link ảnh và checklist nộp bài | Đối chiếu toàn bộ số liệu và phạm vi với tài liệu nguồn P-018 (PRODUCT.md, QA-REPORT.md, lộ trình ngày 23) để không đưa vào số liệu bịa; tự kiểm tra nguyên tắc RACI (đúng 1 A, ít nhất 1 R, AI không là A), kiểm khớp toán học bảng điểm 4 thành viên và xem trực tiếp từng ảnh PNG trước khi đẩy lên repo |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
