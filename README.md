@@ -64,10 +64,10 @@ Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNho
 
 ## Trước khi gửi
 
-- [ ] Bài 1 có bốn ô ma trận và chiến lược với hành động cụ thể.
-- [ ] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
-- [ ] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
-- [ ] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
-- [ ] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
-- [ ] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
+- [x] Bài 1 có bốn ô ma trận và chiến lược với hành động cụ thể.
+- [x] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
+- [x] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
+- [x] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
+- [x] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
+- [x] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
 - [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS trước hạn.

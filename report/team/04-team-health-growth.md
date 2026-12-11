@@ -1,5 +1,7 @@
 # Bài 4 · Team Health & Growth Plan
 
+![Team Health và kế hoạch 30 ngày cho dự án P-018](./04-team-health-growth.png)
+
 > Kế hoạch 1 trang cho 30 ngày tới. Điểm tổng hợp tính từ phiếu chấm 1-5 của 4 thành viên tại [phiếu điểm cá nhân](../working/04-diem-ca-nhan.md).
 
 ## Hiện trạng

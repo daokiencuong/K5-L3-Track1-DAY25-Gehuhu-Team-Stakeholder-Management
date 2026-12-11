@@ -23,10 +23,10 @@ flowchart LR
     AI["AI Engineer (Có - 1)"] --> RAG["RAG trích dẫn và Guardrails"]
     BE["Backend / QA (Có - 1)"] --> RAG
     RAG --> HRFlow
-    FDE["FDE Triển khai (Thiếu - Hiện tại)"].-> HRFlow
-    HRAdv["Cố vấn HR & Tuân thủ (Thiếu - Hiện tại)"].-> PM
-    Eval["AI Evals & Data Eng (Thiếu - 6 tháng)"].-> RAG
-    UX["UX Designer AI (Thiếu - 6 tháng)"].-> FE
+    FDE["FDE Triển khai (Thiếu - Hiện tại)"] -.-> HRFlow
+    HRAdv["Cố vấn HR & Tuân thủ (Thiếu - Hiện tại)"] -.-> PM
+    Eval["AI Evals & Data Eng (Thiếu - 6 tháng)"] -.-> RAG
+    UX["UX Designer AI (Thiếu - 6 tháng)"] -.-> FE
 ```
 
 | Vai trò | Hiện tại: có / thiếu | Sau 6 tháng: cần có / còn thiếu | Trách nhiệm |
